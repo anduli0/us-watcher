@@ -1,1 +1,1 @@
-{"status":"ok","app":"US Stock Watcher","version":"0.1.0","time_utc":"2026-12-14T04:27:28.588602+00:00","session":"weekend","market_data_provider":"yahoo","news_provider":"google","agent_runtime":"llm","llm_enabled":true}
+{"status":"ok","app":"US Stock Watcher","version":"0.1.0","time_utc":"2026-12-14T09:31:31.341510+00:00","session":"premarket","market_data_provider":"yahoo","news_provider":"google","agent_runtime":"llm","llm_enabled":true}
